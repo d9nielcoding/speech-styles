@@ -1,0 +1,13 @@
+{
+  "name": "speech-styles",
+  "version": "0.1.0",
+  "description": "文體模仿 skill 集。目前收錄 wayne-style（萬安體）。",
+  "author": {
+    "name": "D9niel",
+    "url": "https://github.com/d9nielcoding"
+  },
+  "homepage": "https://github.com/d9nielcoding/speech-styles",
+  "repository": "https://github.com/d9nielcoding/speech-styles",
+  "license": "MIT",
+  "keywords": ["writing", "style", "parody", "zh-tw"]
+}

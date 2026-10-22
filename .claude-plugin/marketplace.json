@@ -1,0 +1,16 @@
+{
+  "name": "speech-styles",
+  "description": "文體模仿 skill 集：把一段話改寫成特定的公開發言風格。",
+  "owner": {
+    "name": "D9niel",
+    "url": "https://github.com/d9nielcoding"
+  },
+  "plugins": [
+    {
+      "name": "speech-styles",
+      "source": "./plugins/speech-styles",
+      "description": "wayne-style：用「Wayne 體」（萬安體）生成高密度安撫、低密度承諾的公關回應。僅限顯式呼叫。",
+      "category": "productivity"
+    }
+  ]
+}
