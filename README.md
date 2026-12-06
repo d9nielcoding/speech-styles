@@ -1,5 +1,16 @@
 # speech-styles
 
+> **這個 repo 已搬家並封存，不再更新。**
+>
+> `wayne-style` 現在收錄在 [d9nielcoding/d9niel-tools](https://github.com/d9nielcoding/d9niel-tools)。新的安裝方式（Claude Code）：
+>
+> ```
+> /plugin marketplace add d9nielcoding/d9niel-tools
+> /plugin install d9niel-tools@d9niel-tools
+> ```
+>
+> 裝好後的呼叫名稱是 `/d9niel-tools:wayne-style`（原本是 `/speech-styles:wayne-style`）。以下是搬家前的舊說明，僅供參考。
+
 文體模仿 skill 集：把一段話改寫成特定的公開發言風格。所有 skill 都是**顯式呼叫**，不會自己跳出來。
 
 ## 安裝
